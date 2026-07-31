@@ -51,21 +51,7 @@ SuperNotes
 - Pickers.
 - Organización de un proyecto SwiftUI.
 
-## Capturas
 
-Las imágenes del proyecto se encuentran en la carpeta:
-
-```
-imagenes/
-```
-
-Puedes agregarlas aquí utilizando Markdown:
-
-```md
-![Pantalla principal](imagenes/IMG_0184.png)
-
-![Creación de cuenta](imagenes/IMG_0185.png)
-```
 
 ## Cómo ejecutar el proyecto
 
